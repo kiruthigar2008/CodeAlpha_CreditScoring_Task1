@@ -1,0 +1,10 @@
+# Windows system files
+desktop.ini
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code settings (optional - remove this line if you want to share settings)
+.vscode/
